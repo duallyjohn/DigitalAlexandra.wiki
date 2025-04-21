@@ -1,5 +1,5 @@
 # Welcome to the DigitalAlexandria Wiki
-
+:
 # Axiom Zero: Unveiling the Primacy of Resonance
 
 **Introduction:**
