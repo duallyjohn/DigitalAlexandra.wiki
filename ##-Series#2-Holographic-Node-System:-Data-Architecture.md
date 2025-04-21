@@ -2,7 +2,7 @@
 
 ## Series#2 Holographic Node System: Data Architecture
 
-## *Part 2 in the "Designing a Holographic Node System" series*
+## "Designing a Holographic Node System" series*
 
 ### ## Introduction
 
