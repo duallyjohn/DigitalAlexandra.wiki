@@ -1,5 +1,5 @@
 ```markdown
-# Holographic Node System
+# Holographic Resonance System
 
 ## Main Documentation
 * [Home: The Cosmic Call](home-the-cosmic-call)
