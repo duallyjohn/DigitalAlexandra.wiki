@@ -2,7 +2,7 @@
 
 ## Series#3 Holographic Node System: Visualization Framework
 
-## *Part 3 in the "Designing a Holographic Node System" series*
+## "Designing a Holographic Node System" series*
 
 ### ### ## Introduction
 
