@@ -1,7 +1,23 @@
--- [Home: The Cosmic Call](home-the-cosmic-call.md)
-- [Series#0: The Holographic Principle in Software Architecture](series0-the-holographic-principle.md)
-- [Series#1: Resonant Holographic Software Design and the Digital Alexandria](series1-resonant-holographic-design.md)
-- [Series#2: Holographic Node System – Data Architecture](series2-node-system-data-architecture.md)
-- [Series#3: Holographic Node System – Visualization Framework](series3-node-system-visualization.md)
-- [Series#4: Holographic Node System – Templating and Integration](series4-node-system-templating.md)
-- [Digital Alexandria: The 33 Nodes of Resonance](digital-alexandria-33-nodes.md)
+```markdown
+# Holographic Node System
+
+## Main Documentation
+* [Home: The Cosmic Call](home-the-cosmic-call)
+* [Series#0: The Holographic Principle](series0-the-holographic-principle)
+* [Series#1: Resonant Holographic Design](series1-resonant-holographic-design)
+* [Series#2: Node System Data Architecture](series2-node-system-data-architecture)
+* [Series#3: Node System Visualization](series3-node-system-visualization)
+* [Series#4: Node System Templating](series4-node-system-templating)
+* [Digital Alexandria: 33 Nodes](digital-alexandria-33-nodes)
+
+## Framework Structure
+* [Core Concepts](Core-Concepts)
+  * [Holographic Principles](Holographic-Principles)
+  * [Triadic Structure](Triadic-Structure)
+  * [Node Relationships](Node-Relationships)
+* [Node Catalog](Node-Catalog)
+  * [Flow Nodes (1-11)](Flow-Nodes)
+  * [Network Nodes (1-11)](Network-Nodes)
+  * [Awakening Nodes (1-11)](Awakening-Nodes)
+* [Permutation Mantra Library](Permutation-Mantra-Library)
+```
