@@ -2,8 +2,7 @@
 # Holographic Resonance System
 
 ## Main Documentation
-* [Home:
-* [The Cosmic Call](the-cosmic-call)
+* [Home:The Cosmic Call](the-cosmic-call)
 * [Series#0: The Holographic Principle](series0-the-holographic-principle)
 * [Series#1: Resonant Holographic Design](series1-resonant-holographic-design)
 * [Series#2: Node System Data Architecture](series2-node-system-data-architecture)
