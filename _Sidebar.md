@@ -11,7 +11,8 @@
 * [[04 Series #1: Resonant Holographic Design]]
 * [[05 Series #2: Holographic Node System Data Architecture]]
 * [[06 Series #3: Holographic Node System Visualization Framework]]
-* [[07 Series #4: Holographic Node System Templating and Integration]]
+* [[07 Series #4: Holographic Node System Templating and Integration]]``````markdown
+
 ```
 
 ## Framework Structure
