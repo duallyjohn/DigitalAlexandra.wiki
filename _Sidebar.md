@@ -3,8 +3,8 @@
 
 ## Documentation Series
 * [Home: The Cosmic Call](Home-The-Cosmic-Call)
-* [Axiom Zero](Axiom-Zero)
-* [Digital Alexandria: 33 Nodes](Digital-Alexandria-33-Nodes)
+* [Axiom Zero](https://github.com/duallyjohn/DigitalAlexandra/wiki/01%E2%80%90Axiom-Zero)
+* [Digital Alexandria: 33 Nodes](
 * [Series #0: The Holographic Principle](Series0-The-Holographic-Principle)
 * [Series #1: Resonant Holographic Design](Series1-Resonant-Holographic-Design)
 * [Series #2: Node System Data Architecture](Series2-Node-System-Data-Architecture)
