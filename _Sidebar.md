@@ -5,13 +5,13 @@
 
 ## Documentation Series
 * [[Home: The Cosmic Call]]
-* [[Axiom Zero]]
-* [[Digital Alexandria: 33 Nodes Of Resonance]]
-* [[Series #0: The Holographic Principle]]
-* [[Series #1: Resonant Holographic Design]]
-* [[Series #2: Holographic Node System Data Architecture]]
-* [[Series #3: Holographic Node System Visualization Framework]]
-* [[Series #4: Holographic Node System Templating and Integration]]
+* [[01-Axiom Zero]]
+* [[02 Digital Alexandria: 33 Nodes Of Resonance]]
+* [[03 Series #0: The Holographic Principle]]
+* [[04 Series #1: Resonant Holographic Design]]
+* [[05 Series #2: Holographic Node System Data Architecture]]
+* [[06 Series #3: Holographic Node System Visualization Framework]]
+* [[07 Series #4: Holographic Node System Templating and Integration]]
 ```
 
 ## Framework Structure
